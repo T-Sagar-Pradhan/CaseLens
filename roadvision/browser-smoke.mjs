@@ -11,8 +11,10 @@ try{
  await page.getByRole('button',{name:'Analyze scene'}).click();
  await page.waitForFunction(()=>document.querySelector('#frames').textContent==='1',{},{timeout:120000});
  const results=await page.locator('#detections').innerText();console.log(results);assert.match(results,/bus/);assert.match(results,/person/);
+ await page.locator('#region').uncheck();assert.equal(await page.locator('#review-count').textContent(),'0');await page.locator('#region').check();assert.equal(await page.locator('#frames').textContent(),'1');
  const download=page.waitForEvent('download');await page.getByRole('button',{name:'Export CSV'}).click();assert.equal((await download).suggestedFilename(),'roadvision-session.csv');
  await page.screenshot({path:'roadvision-desktop.png',fullPage:true});
+ await page.locator('#file').setInputFiles('public/sample.jpg');await page.waitForFunction(()=>document.querySelector('#message').textContent.includes('Image ready'));await page.getByRole('button',{name:'Analyze scene'}).click();await page.waitForFunction(()=>document.querySelector('#frames').textContent==='1',{},{timeout:120000});assert.match(await page.locator('#detections').innerText(),/bus/);
  await page.setViewportSize({width:390,height:844});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  await page.screenshot({path:'roadvision-mobile.png',fullPage:true});assert.deepEqual(errors,[]);
  console.log('Browser real model inference, CSV and mobile width passed.');

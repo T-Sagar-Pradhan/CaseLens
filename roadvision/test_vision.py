@@ -30,3 +30,20 @@ def test_sample_real_inference():
     response=client.post("/api/detect/image",files={"file":("sample.jpg",p.read_bytes(),"image/jpeg")})
     assert response.status_code==200
     assert {"person","bus"}<={b["label"] for b in response.json()["detections"]}
+
+@pytest.mark.skipif(not MODEL.exists(),reason="verified assets not installed")
+def test_video_real_inference(tmp_path):
+    import cv2
+    from pathlib import Path
+    p=Path(__file__).parent/"public/sample.jpg"
+    sample=cv2.imread(str(p))
+    assert sample is not None
+    sample=cv2.resize(sample,(320,240))
+    path=tmp_path/"sample.mp4"
+    writer=cv2.VideoWriter(str(path),cv2.VideoWriter_fourcc(*"mp4v"),5,(320,240))
+    assert writer.isOpened()
+    for _ in range(10):writer.write(sample)
+    writer.release()
+    result=client.post("/api/detect/video",files={"file":("sample.mp4",path.read_bytes(),"video/mp4")})
+    assert result.status_code==200
+    assert len(result.json()["frames"])==2
