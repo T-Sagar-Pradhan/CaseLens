@@ -1,0 +1,184 @@
+{
+  "parts": 9,
+  "metrics": {
+    "train": 8402,
+    "validation": 1601,
+    "test": 3080,
+    "labels": 77,
+    "accuracy": 0.9088,
+    "macro_f1": 0.9089,
+    "threshold": 0.65,
+    "tradeoff": [
+      {
+        "threshold": 0.35,
+        "routed": 2996,
+        "total": 3080,
+        "errors": 225,
+        "precision": 0.9249,
+        "coverage": 0.9727
+      },
+      {
+        "threshold": 0.45,
+        "routed": 2926,
+        "total": 3080,
+        "errors": 181,
+        "precision": 0.9381,
+        "coverage": 0.95
+      },
+      {
+        "threshold": 0.55,
+        "routed": 2838,
+        "total": 3080,
+        "errors": 146,
+        "precision": 0.9486,
+        "coverage": 0.9214
+      },
+      {
+        "threshold": 0.65,
+        "routed": 2749,
+        "total": 3080,
+        "errors": 121,
+        "precision": 0.956,
+        "coverage": 0.8925
+      },
+      {
+        "threshold": 0.75,
+        "routed": 2632,
+        "total": 3080,
+        "errors": 87,
+        "precision": 0.9669,
+        "coverage": 0.8545
+      },
+      {
+        "threshold": 0.85,
+        "routed": 2509,
+        "total": 3080,
+        "errors": 63,
+        "precision": 0.9749,
+        "coverage": 0.8146
+      },
+      {
+        "threshold": 0.95,
+        "routed": 2205,
+        "total": 3080,
+        "errors": 29,
+        "precision": 0.9868,
+        "coverage": 0.7159
+      }
+    ],
+    "validation_tradeoff": [
+      {
+        "threshold": 0.35,
+        "routed": 1545,
+        "total": 1601,
+        "errors": 127,
+        "precision": 0.9178,
+        "coverage": 0.965
+      },
+      {
+        "threshold": 0.45,
+        "routed": 1513,
+        "total": 1601,
+        "errors": 107,
+        "precision": 0.9293,
+        "coverage": 0.945
+      },
+      {
+        "threshold": 0.55,
+        "routed": 1470,
+        "total": 1601,
+        "errors": 84,
+        "precision": 0.9429,
+        "coverage": 0.9182
+      },
+      {
+        "threshold": 0.65,
+        "routed": 1420,
+        "total": 1601,
+        "errors": 65,
+        "precision": 0.9542,
+        "coverage": 0.8869
+      },
+      {
+        "threshold": 0.75,
+        "routed": 1369,
+        "total": 1601,
+        "errors": 50,
+        "precision": 0.9635,
+        "coverage": 0.8551
+      },
+      {
+        "threshold": 0.85,
+        "routed": 1279,
+        "total": 1601,
+        "errors": 31,
+        "precision": 0.9758,
+        "coverage": 0.7989
+      },
+      {
+        "threshold": 0.95,
+        "routed": 1111,
+        "total": 1601,
+        "errors": 13,
+        "precision": 0.9883,
+        "coverage": 0.6939
+      }
+    ],
+    "confusions": [
+      {
+        "truth": "balance_not_updated_after_bank_transfer",
+        "predicted": "pending_transfer",
+        "count": 4
+      },
+      {
+        "truth": "card_arrival",
+        "predicted": "card_delivery_estimate",
+        "count": 4
+      },
+      {
+        "truth": "compromised_card",
+        "predicted": "lost_or_stolen_card",
+        "count": 4
+      },
+      {
+        "truth": "card_acceptance",
+        "predicted": "card_not_working",
+        "count": 3
+      },
+      {
+        "truth": "disposable_card_limits",
+        "predicted": "getting_virtual_card",
+        "count": 3
+      },
+      {
+        "truth": "exchange_charge",
+        "predicted": "exchange_rate",
+        "count": 3
+      },
+      {
+        "truth": "fiat_currency_support",
+        "predicted": "exchange_via_app",
+        "count": 3
+      },
+      {
+        "truth": "get_disposable_virtual_card",
+        "predicted": "getting_virtual_card",
+        "count": 3
+      },
+      {
+        "truth": "receiving_money",
+        "predicted": "transfer_into_account",
+        "count": 3
+      },
+      {
+        "truth": "top_up_failed",
+        "predicted": "top_up_reverted",
+        "count": 3
+      }
+    ],
+    "data_sha256": {
+      "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+      "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+    }
+  }
+}

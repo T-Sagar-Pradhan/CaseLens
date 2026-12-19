@@ -1,0 +1,82 @@
+[
+  {
+    "text": "How do I locate my card?",
+    "label": "lost_or_stolen_card",
+    "confidence": 0.4603295640625927
+  },
+  {
+    "text": "I still have not received my new card, I ordered over a week ago.",
+    "label": "card_arrival",
+    "confidence": 0.9999074830633127
+  },
+  {
+    "text": "I ordered a card but it has not arrived. Help please!",
+    "label": "card_arrival",
+    "confidence": 0.7894875901396514
+  },
+  {
+    "text": "Is there a way to know when my card will arrive?",
+    "label": "card_delivery_estimate",
+    "confidence": 0.38537401045498276
+  },
+  {
+    "text": "My card has not arrived yet.",
+    "label": "card_arrival",
+    "confidence": 0.9807273781831187
+  },
+  {
+    "text": "When will I get my card?",
+    "label": "card_delivery_estimate",
+    "confidence": 0.9888111431477825
+  },
+  {
+    "text": "Do you know if there is a tracking number for the new card you sent me?",
+    "label": "card_arrival",
+    "confidence": 0.9998874601159621
+  },
+  {
+    "text": "i have not received my card",
+    "label": "card_arrival",
+    "confidence": 0.737325794109675
+  },
+  {
+    "text": "still waiting on that card",
+    "label": "card_arrival",
+    "confidence": 0.9588166663762066
+  },
+  {
+    "text": "Is it normal to have to wait over a week for my new card?",
+    "label": "card_arrival",
+    "confidence": 0.8513859683142166
+  },
+  {
+    "text": "How do I track my card?",
+    "label": "card_arrival",
+    "confidence": 0.9416700964330672
+  },
+  {
+    "text": "How long does a card delivery take?",
+    "label": "card_delivery_estimate",
+    "confidence": 0.9857302030080123
+  },
+  {
+    "text": "I still don't have my card after 2 weeks.  What should I do?",
+    "label": "card_arrival",
+    "confidence": 0.9591444176103069
+  },
+  {
+    "text": "still waiting on my new card",
+    "label": "card_arrival",
+    "confidence": 0.9985842031481276
+  },
+  {
+    "text": "I am still waiting for my card after 1 week.  Is this ok?",
+    "label": "card_arrival",
+    "confidence": 0.9991564713672965
+  },
+  {
+    "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+    "label": "card_arrival",
+    "confidence": 0.6550119105664958
+  }
+]
