@@ -1,0 +1,1 @@
+{"name":"roadvision-lab","private":true,"version":"2.0.0","type":"module","scripts":{"assets":"node install-runtime.mjs","test":"node public/test-vision.mjs","test:browser":"node browser-smoke.mjs"},"devDependencies":{"onnxruntime-web":"1.22.0","playwright":"1.66.1"}}

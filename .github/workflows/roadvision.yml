@@ -1,0 +1,37 @@
+name: RoadVision verification
+on:
+  push:
+    branches: [main, 'roadvision-*']
+    paths: ['roadvision/**', '.github/workflows/roadvision.yml']
+  pull_request:
+    branches: [main]
+    paths: ['roadvision/**', '.github/workflows/roadvision.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: roadvision
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements.txt
+      - run: python setup_assets.py
+      - run: python -m pytest -q
+      - run: npm install
+      - run: npm test
+      - run: npm run assets
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: roadvision-ui
+          path: roadvision/roadvision-*.png
