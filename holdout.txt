@@ -1,0 +1,5 @@
+Duplicate|coffee charged twice today|I see a duplicate debit|two entries for the same purchase|the cafe billed me double|one taxi ride and two payments|my statement shows repeated deductions
+Transfer|my rent transfer hasn't landed|wire to Paris is late|the recipient got nothing|money I sent hasn't arrived|my brother is still waiting for the funds|bank trnsfer stuck
+Refund|still no refund from airline|I returned shoes last week and need money back|merchant promised credit|refund didnt come through|awaiting reimbursement|when do I get refunded
+Access|login keeps failing|unable to sign in today|passcode forgotten|I have been locked out|my password doesn't work|cannot open the app
+Declined|my grocery payment was rejected|debit card keeps getting declined|terminal says transaction refused|online payment failed again|card won't go through|tap to pay doesn't work

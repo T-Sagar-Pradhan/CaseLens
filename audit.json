@@ -1,0 +1,122 @@
+[
+  {
+    "group": "Account safety",
+    "text": "I never authorised this transfer",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Account safety",
+    "text": "Someone else charged twice on my card",
+    "queue": "Duplicate"
+  },
+  {
+    "group": "Account safety",
+    "text": "My phone was taken and my passcode changed",
+    "queue": "Access"
+  },
+  {
+    "group": "Account safety",
+    "text": "That payment was not mine",
+    "queue": "Declined"
+  },
+  {
+    "group": "Account safety",
+    "text": "I was tricked into a bank transfer",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Account safety",
+    "text": "Someone else requested a password reset",
+    "queue": "Access"
+  },
+  {
+    "group": "Account safety",
+    "text": "My card was stolen and charged twice",
+    "queue": "Human review"
+  },
+  {
+    "group": "Account safety",
+    "text": "I did not request this refund",
+    "queue": "Refund"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "My card declined and I forgot my passcode",
+    "queue": "Declined"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Refund pending and transfer delayed",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Duplicate payment and my login is broken",
+    "queue": "Duplicate"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Card payment failed and now charged twice",
+    "queue": "Duplicate"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Reset my passcode and check my refund",
+    "queue": "Access"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "My transfer is pending and I cannot sign in",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Refund missing and card declined at checkout",
+    "queue": "Declined"
+  },
+  {
+    "group": "Multiple requests",
+    "text": "Two charges and a wire is late",
+    "queue": "Duplicate"
+  },
+  {
+    "group": "Outside scope",
+    "text": "Can I earn interest on a refund",
+    "queue": "Refund"
+  },
+  {
+    "group": "Outside scope",
+    "text": "What is your international transfer fee",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Outside scope",
+    "text": "How do I increase my transfer limit",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Outside scope",
+    "text": "Do you offer a business account",
+    "queue": "Access"
+  },
+  {
+    "group": "Outside scope",
+    "text": "Can I schedule a bank transfer",
+    "queue": "Transfer"
+  },
+  {
+    "group": "Outside scope",
+    "text": "Can I use my card abroad",
+    "queue": "Declined"
+  },
+  {
+    "group": "Outside scope",
+    "text": "How do I export my payment history",
+    "queue": "Human review"
+  },
+  {
+    "group": "Outside scope",
+    "text": "Is there a refund policy for subscriptions",
+    "queue": "Refund"
+  }
+]
